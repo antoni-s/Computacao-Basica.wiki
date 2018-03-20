@@ -10,6 +10,10 @@
      - [Representação de Dados](https://github.com/antoni-s/Computacao-Basica/blob/master/_docs/Aula-02a.pdf)
      - [Laboratório 02](https://github.com/antoni-s/Computacao-Basica/wiki/aula2-2018-03-16)
 
+* Aula 3: 20/03/2018
+     - [Manipulação de Bits](https://github.com/antoni-s/Computacao-Basica/blob/master/_docs/Aula-03a.pdf)
+     - [Laboratório 03](https://github.com/antoni-s/Computacao-Basica/wiki/aula03-2018-03-20)
+
 
 
 
